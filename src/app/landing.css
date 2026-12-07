@@ -892,6 +892,45 @@ html.reveal-ready [data-reveal-stagger] > [data-reveal]:nth-child(6) {
   height: min(75vh, 750px);
 }
 
+.gallery-slider-button {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgb(255 255 255 / 35%);
+  border-radius: 50%;
+  background: rgb(7 35 39 / 76%);
+  color: white;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.gallery-slider-button:hover {
+  background: var(--brand-teal);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.gallery-slider-previous {
+  inset-inline-end: 1rem;
+}
+
+.gallery-slider-next {
+  inset-inline-start: 1rem;
+}
+
+.gallery-dialog-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-inline: 0.75rem;
+  color: #c9dcda;
+  font-size: 0.82rem;
+}
+
 .families {
   background: var(--brand-gold-soft);
 }
@@ -1294,6 +1333,19 @@ html.reveal-ready [data-reveal-stagger] > [data-reveal]:nth-child(6) {
     height: 28px;
   }
 
+  .gallery-slider-button {
+    width: 38px;
+    height: 38px;
+  }
+
+  .gallery-slider-previous {
+    inset-inline-end: 0.5rem;
+  }
+
+  .gallery-slider-next {
+    inset-inline-start: 0.5rem;
+  }
+
   .family-grid {
     grid-template-columns: 1fr;
     gap: 0;
@@ -1326,7 +1378,8 @@ html.reveal-ready [data-reveal-stagger] > [data-reveal]:nth-child(6) {
   .visit-step,
   .country-card,
   .benefit-list li,
-  .desktop-nav a::after {
+  .desktop-nav a::after,
+  .gallery-slider-button {
     transition: none !important;
   }
 
