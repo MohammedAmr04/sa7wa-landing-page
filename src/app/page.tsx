@@ -7,6 +7,7 @@ import { Header } from "@/components/landing/header";
 import { Hero } from "@/components/landing/hero";
 import { Services } from "@/components/landing/services";
 import { VisitSupport } from "@/components/landing/visit-support";
+import { RevealObserver } from "@/components/landing/reveal-observer";
 import { WhySa7wa } from "@/components/landing/why-sa7wa";
 import "./landing.css";
 
@@ -15,6 +16,7 @@ export default function Home() {
     <>
       <a href="#main-content" className="skip-link">انتقل إلى المحتوى</a>
       <Header />
+      <RevealObserver />
       <main id="main-content">
         <Hero />
         <About />

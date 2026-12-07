@@ -15,7 +15,7 @@ export function WhySa7wa() {
   return (
     <section id="why-sa7wa" className="section section-anchor why" aria-labelledby="why-title">
       <div className="shell why-grid">
-        <div className="why-intro">
+        <div className="why-intro" data-reveal>
           <p className="eyebrow eyebrow-light"><span /> لماذا الصحوة الجديدة؟</p>
           <h2 id="why-title" className="section-title">
             رعاية ترى الإنسان، وليس الحالة فقط
@@ -25,9 +25,9 @@ export function WhySa7wa() {
             مهمًا في طريق الاستقرار والتعافي.
           </p>
         </div>
-        <ul className="benefit-list">
+        <ul className="benefit-list" data-reveal-stagger>
           {benefits.map((benefit) => (
-            <li key={benefit}>
+            <li key={benefit} data-reveal>
               <span className="benefit-check"><Check aria-hidden="true" size={18} /></span>
               {benefit}
             </li>

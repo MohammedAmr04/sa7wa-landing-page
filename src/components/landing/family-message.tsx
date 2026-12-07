@@ -5,7 +5,7 @@ export function FamilyMessage() {
   return (
     <section id="families" className="section section-anchor families" aria-labelledby="families-title">
       <div className="shell family-grid">
-        <div className="family-visual">
+        <div className="family-visual" data-reveal>
           <Image
             src="/assets/family-support.png"
             alt="أسرة تجلس مع مختصة في جلسة دعم واطمئنان"
@@ -14,7 +14,7 @@ export function FamilyMessage() {
             className="object-cover"
           />
         </div>
-        <div className="family-content">
+        <div className="family-content" data-reveal>
           <p className="eyebrow"><span /> رسالتنا إلى الأسرة</p>
           <h2 id="families-title" className="section-title">
             لستم وحدكم في هذه الرحلة

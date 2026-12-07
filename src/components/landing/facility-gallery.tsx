@@ -65,7 +65,7 @@ export function FacilityGallery() {
   return (
     <section id="life-inside" className="section section-anchor gallery" aria-labelledby="gallery-title">
       <div className="shell">
-        <div className="section-head gallery-head">
+        <div className="section-head gallery-head" data-reveal>
           <div>
             <p className="eyebrow"><span /> الحياة داخل المركز</p>
             <h2 id="gallery-title" className="section-title">
@@ -77,10 +77,10 @@ export function FacilityGallery() {
             والأنشطة والبرامج التأهيلية.
           </p>
         </div>
-        <div className="gallery-grid">
+        <div className="gallery-grid" data-reveal-stagger>
           {photos.map((photo, index) => (
             <Dialog key={photo.src}>
-              <DialogTrigger className={`gallery-card gallery-card-${index + 1}`} aria-label={`عرض صورة ${photo.title} بحجم أكبر`}>
+              <DialogTrigger className={`gallery-card gallery-card-${index + 1}`} aria-label={`عرض صورة ${photo.title} بحجم أكبر`} data-reveal>
                 <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 650px) 100vw, (max-width: 1000px) 50vw, 33vw" className="object-cover" />
                 <span className="gallery-card-shade" />
                 <span className="gallery-card-copy">

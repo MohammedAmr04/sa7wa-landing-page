@@ -24,7 +24,7 @@ export function VisitSupport() {
   return (
     <section id="visit-support" className="section section-anchor visit-support" aria-labelledby="visit-support-title">
       <div className="shell visit-support-grid">
-        <div className="visit-steps">
+        <div className="visit-steps" data-reveal>
           <p className="eyebrow"><span /> قبل الوصول</p>
           <h2 id="visit-support-title" className="section-title">
             معلومات تساعدك على ترتيب الزيارة
@@ -32,9 +32,9 @@ export function VisitSupport() {
           <p className="visit-lead">
             نرافقك بالمعلومات من أول تواصل، عشان تكون كل خطوة مفهومة ومطمئنة قبل بداية البرنامج.
           </p>
-          <ol className="visit-step-list">
+          <ol className="visit-step-list" data-reveal-stagger>
             {visitSteps.map((step, index) => (
-              <li key={step.title} className="visit-step">
+              <li key={step.title} className="visit-step" data-reveal>
                 <span className="visit-step-number">{index + 1}</span>
                 <div>
                   <h3>{step.title}</h3>
@@ -45,7 +45,7 @@ export function VisitSupport() {
           </ol>
         </div>
 
-        <aside className="visit-panel" aria-labelledby="visit-panel-title">
+        <aside className="visit-panel" aria-labelledby="visit-panel-title" data-reveal>
           <p className="eyebrow eyebrow-light"><span /> تنسيق المواعيد داخل مصر</p>
           <h2 id="visit-panel-title">استقبال الاستفسارات من الدول العربية</h2>
           <p>

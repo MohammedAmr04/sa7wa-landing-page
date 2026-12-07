@@ -7,7 +7,7 @@ export function Hero() {
   return (
     <section id="home" className="hero section-anchor" aria-labelledby="hero-title">
       <div className="shell hero-grid">
-        <div className="hero-copy">
+        <div className="hero-copy" data-reveal>
           <p className="eyebrow"><span /> مركز الصحوة الجديدة للطب النفسي</p>
           <h1 id="hero-title">
             بداية جديدة لحياة
@@ -37,7 +37,7 @@ export function Hero() {
             <ArrowUpLeft aria-hidden="true" size={18} />
           </a>
         </div>
-        <div className="hero-visual">
+        <div className="hero-visual" data-reveal>
           <div className="hero-image-wrap">
             <Image
               src="/assets/facility-hero-exterior.jpeg"

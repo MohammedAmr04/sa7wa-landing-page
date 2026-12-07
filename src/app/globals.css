@@ -91,6 +91,7 @@
 
   html {
     font-family: var(--font-brand-sans);
+    scroll-padding-top: 7.5rem;
     scroll-behavior: smooth;
   }
 
@@ -99,6 +100,7 @@
     font-family: var(--font-brand-sans);
     font-size: var(--font-size-body);
     line-height: var(--line-height-body);
+    overflow-x: clip;
   }
 
   h1,

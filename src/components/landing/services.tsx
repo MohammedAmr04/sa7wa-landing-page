@@ -76,7 +76,7 @@ export function Services() {
   return (
     <section id="services" className="section section-anchor services" aria-labelledby="services-title">
       <div className="shell">
-        <div className="section-head services-head">
+        <div className="section-head services-head" data-reveal>
           <div>
             <p className="eyebrow"><span /> خدماتنا</p>
             <h2 id="services-title" className="section-title">
@@ -95,6 +95,7 @@ export function Services() {
               <article
                 key={service.value}
                 className={`service-item service-feature ${index % 2 ? "service-feature-reverse" : ""}`}
+                data-reveal
               >
                 <div className="service-feature-grid">
                   <div className="service-feature-image">

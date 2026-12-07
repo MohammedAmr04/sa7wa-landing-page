@@ -9,7 +9,7 @@ import {
 export function Contact() {
   return (
     <section id="contact" className="section section-anchor contact" aria-labelledby="contact-title">
-      <div className="shell contact-inner">
+      <div className="shell contact-inner" data-reveal>
         <p className="eyebrow eyebrow-light"><span /> ابدأ خطوة التغيير</p>
         <h2 id="contact-title">خطوتك الأولى قد تفتح بابًا لبداية جديدة</h2>
         <p>

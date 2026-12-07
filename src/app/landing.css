@@ -11,6 +11,39 @@
   padding-block: var(--section-space);
 }
 
+html.reveal-ready [data-reveal] {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 720ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 720ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.reveal-ready [data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+html.reveal-ready [data-reveal-stagger] > [data-reveal]:nth-child(2) {
+  transition-delay: 90ms;
+}
+
+html.reveal-ready [data-reveal-stagger] > [data-reveal]:nth-child(3) {
+  transition-delay: 160ms;
+}
+
+html.reveal-ready [data-reveal-stagger] > [data-reveal]:nth-child(4) {
+  transition-delay: 230ms;
+}
+
+html.reveal-ready [data-reveal-stagger] > [data-reveal]:nth-child(5) {
+  transition-delay: 300ms;
+}
+
+html.reveal-ready [data-reveal-stagger] > [data-reveal]:nth-child(6) {
+  transition-delay: 370ms;
+}
+
 .skip-link {
   position: fixed;
   z-index: 100;
@@ -39,9 +72,11 @@
 }
 
 .site-header {
-  position: relative;
+  position: sticky;
+  top: 0;
   z-index: 30;
   background: var(--brand-ivory);
+  box-shadow: 0 1px 0 rgb(17 46 50 / 7%);
 }
 
 .topbar {
@@ -120,9 +155,32 @@
   transition: color 180ms ease;
 }
 
+.desktop-nav a {
+  position: relative;
+  padding-block: 0.35rem;
+}
+
+.desktop-nav a::after {
+  position: absolute;
+  inset-inline: 0.1rem;
+  bottom: 0;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--brand-gold);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 220ms ease;
+}
+
 .desktop-nav a:hover,
 .footer nav a:hover {
   color: var(--brand-teal);
+}
+
+.desktop-nav a:hover::after,
+.desktop-nav a:focus-visible::after {
+  transform: scaleX(1);
 }
 
 .nav-actions {
@@ -136,6 +194,13 @@
   border-radius: 999px;
   font-size: 0.85rem;
   font-weight: 600;
+  box-shadow: 0 8px 20px rgb(7 70 75 / 12%);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.nav-contact:hover {
+  box-shadow: 0 12px 26px rgb(7 70 75 / 18%);
+  transform: translateY(-2px);
 }
 
 .mobile-menu-trigger {
@@ -230,6 +295,13 @@
   border-radius: 999px;
   font-size: 0.98rem;
   font-weight: 600;
+  box-shadow: 0 8px 20px rgb(7 70 75 / 11%);
+  transition: transform 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+}
+
+.button-large:hover {
+  box-shadow: 0 13px 28px rgb(7 70 75 / 16%);
+  transform: translateY(-2px);
 }
 
 .button-outline {
@@ -254,6 +326,14 @@
 
 .text-link {
   margin-top: 1.2rem;
+}
+
+.text-link svg {
+  transition: transform 220ms ease;
+}
+
+.text-link:hover svg {
+  transform: translate(-3px, -3px);
 }
 
 .hero-visual {
@@ -333,6 +413,18 @@
   background: var(--brand-sage);
 }
 
+.about-media img,
+.family-visual img,
+.service-feature-image img {
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.about-media:hover img,
+.family-visual:hover img,
+.service-feature:hover .service-feature-image img {
+  transform: scale(1.035);
+}
+
 .about-media-caption {
   position: absolute;
   inset-inline-start: 1rem;
@@ -385,6 +477,13 @@
   border: 1px solid rgb(12 106 112 / 14%);
   border-radius: 1.1rem;
   background: white;
+  transition: border-color 220ms ease, background-color 220ms ease, transform 220ms ease;
+}
+
+.visit-step:hover {
+  border-color: rgb(12 106 112 / 32%);
+  background: #fbfefd;
+  transform: translateY(-2px);
 }
 
 .visit-step-number {
@@ -475,6 +574,13 @@
   border: 1px solid rgb(255 255 255 / 15%);
   border-radius: 1rem;
   background: rgb(255 255 255 / 9%);
+  transition: background-color 220ms ease, border-color 220ms ease, transform 220ms ease;
+}
+
+.country-card:hover {
+  border-color: rgb(255 255 255 / 32%);
+  background: rgb(255 255 255 / 14%);
+  transform: translateY(-2px);
 }
 
 .country-card strong {
@@ -656,6 +762,13 @@
   padding: 1rem 0.7rem;
   border-bottom: 1px solid rgb(255 255 255 / 15%);
   font-size: 0.95rem;
+  transition: color 220ms ease, padding-inline 220ms ease, background-color 220ms ease;
+}
+
+.benefit-list li:hover {
+  padding-inline: 1rem;
+  background: rgb(255 255 255 / 5%);
+  color: white;
 }
 
 .benefit-check {
@@ -1197,6 +1310,26 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html.reveal-ready [data-reveal],
+  html.reveal-ready [data-reveal].is-revealed {
+    opacity: 1;
+    transform: none;
+    transition: none !important;
+  }
+
+  .nav-contact,
+  .button-large,
+  .text-link svg,
+  .about-media img,
+  .family-visual img,
+  .service-feature-image img,
+  .visit-step,
+  .country-card,
+  .benefit-list li,
+  .desktop-nav a::after {
+    transition: none !important;
+  }
+
   .gallery-card img,
   .desktop-nav a,
   .footer nav a,
