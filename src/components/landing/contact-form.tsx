@@ -45,7 +45,7 @@ export function ContactForm() {
 
       <div className="contact-form-grid">
         <label className="form-field">
-          <span>الاسم الكامل</span>
+          <span>الاسم الأول</span>
           <input name="name" type="text" placeholder="اكتب اسمك" autoComplete="name" required />
         </label>
 
@@ -97,7 +97,7 @@ export function ContactForm() {
 
       <label className="contact-consent">
         <input type="checkbox" required />
-        <span>أوافق على استخدام بيانات التواصل للرد على طلبي، مع الحفاظ على الخصوصية والسرية.</span>
+        <span>أوافق على استخدام بيانات التواصل للرد على طلبي وفق <a href="/privacy">سياسة الخصوصية</a>.</span>
       </label>
 
       <button type="submit" className={buttonVariants({ className: "contact-submit button-large" })}>

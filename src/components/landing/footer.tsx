@@ -18,6 +18,7 @@ export function Footer() {
           <a href="#services">الخدمات</a>
           <a href="#life-inside">الحياة داخل المركز</a>
           <a href="#contact">تواصل معنا</a>
+          <a href="/privacy">سياسة الخصوصية</a>
         </nav>
         <a href={contactPhoneHref} className="footer-phone" dir="ltr">
           <Phone aria-hidden="true" size={17} />
