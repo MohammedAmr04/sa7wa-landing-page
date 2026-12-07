@@ -915,11 +915,11 @@ html.reveal-ready [data-reveal-stagger] > [data-reveal]:nth-child(6) {
 }
 
 .gallery-slider-previous {
-  inset-inline-end: 1rem;
+  inset-inline-start: 1rem;
 }
 
 .gallery-slider-next {
-  inset-inline-start: 1rem;
+  inset-inline-end: 1rem;
 }
 
 .gallery-dialog-meta {
@@ -1339,11 +1339,11 @@ html.reveal-ready [data-reveal-stagger] > [data-reveal]:nth-child(6) {
   }
 
   .gallery-slider-previous {
-    inset-inline-end: 0.5rem;
+    inset-inline-start: 0.5rem;
   }
 
   .gallery-slider-next {
-    inset-inline-start: 0.5rem;
+    inset-inline-end: 0.5rem;
   }
 
   .family-grid {
