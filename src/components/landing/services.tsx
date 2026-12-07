@@ -7,8 +7,8 @@ const services = [
     number: "01",
     title: "الطب النفسي والعلاج النفسي",
     intro: "تقييم مهني ومتابعة علاجية تراعي احتياجات كل حالة.",
-    image: "/assets/office.jpeg",
-    imageAlt: "مكتب هادئ داخل مركز الصحوة الجديدة",
+    image: "/assets/service-psychiatry.png",
+    imageAlt: "جلسة استشارة نفسية فردية داخل غرفة علاج هادئة",
     icon: Brain,
     points: [
       "التقييم والتشخيص النفسي",
@@ -24,8 +24,8 @@ const services = [
     number: "02",
     title: "برامج التأهيل السلوكي",
     intro: "مهارات عملية لتطوير السلوك والتعامل مع الانفعالات.",
-    image: "/assets/shared-lounge.jpeg",
-    imageAlt: "مساحة جلوس مشتركة ومريحة داخل المركز",
+    image: "/assets/service-behavior.png",
+    imageAlt: "جلسة تدريب جماعية لتنمية مهارات التحكم في الانفعالات",
     icon: RefreshCcw,
     points: [
       "العلاج المعرفي السلوكي (CBT)",
@@ -41,8 +41,8 @@ const services = [
     number: "03",
     title: "برامج التأهيل والتعافي",
     intro: "خطة فردية ودعم مستمر للعودة التدريجية إلى الحياة اليومية.",
-    image: "/assets/outdoor-garden.jpeg",
-    imageAlt: "مساحة خارجية خضراء داخل مركز الصحوة الجديدة",
+    image: "/assets/service-recovery.png",
+    imageAlt: "نشاط تعافٍ هادئ في الحديقة مع فريق دعم",
     icon: HeartHandshake,
     points: [
       "برامج تأهيل نفسي وسلوكي متكاملة",
@@ -58,8 +58,8 @@ const services = [
     number: "04",
     title: "الدعم النفسي والإرشاد الأسري",
     intro: "نساند الأسرة بالمعلومات والمهارات التي تساعدها على دعم أحبائها.",
-    image: "/assets/family-support.png",
-    imageAlt: "أسرة تجلس مع مختصة في جلسة دعم واطمئنان",
+    image: "/assets/service-family.png",
+    imageAlt: "جلسة إرشاد أسري داعمة مع مختصة نفسية",
     icon: Users,
     points: [
       "جلسات إرشاد ودعم نفسي للأسر",
